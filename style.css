@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header { padding: 20px; }
+
+.container {
+    border: 1px solid #000;
+    max-width: 700px;
+    padding: 20px;
+    margin: 150px auto;
+}
+
+.container .main-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input {
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #000;
+}
+
+button.btnSubmit {
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+p#displayText {margin-inline: auto; font-size: 20px;}
+p#displayText1 {margin-inline: auto; font-size: 20px;}
